@@ -140,6 +140,8 @@ Academic paper citation is a community norm (use the BibTeX below); CC BY is wha
 
 ## Citation
 
+Use the [project DOI](https://doi.org/10.5281/zenodo.23196838) for citations across versions. The archived release has version DOI [10.5281/zenodo.23196839](https://doi.org/10.5281/zenodo.23196839).
+
 If you use smolperfleaderboard, the leaderboard, harness, or results, please credit this work and cite it as (also in [`CITATION.cff`](CITATION.cff)):
 
 ```bibtex

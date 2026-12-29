@@ -6,18 +6,18 @@ authors:
   - family-names: Singh
     given-names: Yuvraj
     orcid: "https://orcid.org/0009-0005-4120-555X"
-date-released: "2026-01-01"
+date-released: "2026-10-06"
 year: 2026
 url: "https://github.com/YuvrajSingh-mist/smolperfleaderboard"
 repository-code: "https://github.com/YuvrajSingh-mist/smolperfleaderboard"
 license: Apache-2.0
 doi: "10.5281/zenodo.23196839"
 preferred-citation:
-  type: generic
+  type: software
   title: "smolperfleaderboard: On-Device LLM Leaderboard"
   authors:
     - family-names: Singh
       given-names: Yuvraj
   year: 2026
+  doi: "10.5281/zenodo.23196838"
   url: "https://github.com/YuvrajSingh-mist/smolperfleaderboard"
-  howpublished: "\\url{https://github.com/YuvrajSingh-mist/smolperfleaderboard}"
