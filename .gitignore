@@ -60,3 +60,7 @@ __pycache__/
 *.pidfile
 powermetrics.log
 rss.log
+
+# Local-only leaderboard folders; never track copies or gitlinks in this repo
+/leaderboard/
+/smolperfbenchmark-leaderboard/
