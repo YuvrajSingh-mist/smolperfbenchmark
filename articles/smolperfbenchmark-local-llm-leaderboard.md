@@ -4,7 +4,7 @@ A public **local LLM benchmark** / **LLM benchmark leaderboard** for edge boards
 
 **Yuvraj Singh** · Sep 2026  
 **Live leaderboard:** [smolperfleaderboard.vercel.app](https://smolperfleaderboard.vercel.app/)  
-**Harness:** [github.com/YuvrajSingh-mist/smolperfleaderboard](https://github.com/YuvrajSingh-mist/smolperfleaderboard)
+**Harness:** [github.com/YuvrajSingh-mist/smolperfbenchmark](https://github.com/YuvrajSingh-mist/smolperfbenchmark)
 
 ---
 
@@ -146,8 +146,8 @@ If you cite a number from the leaderboard, cite the **full config** and the date
 ## Reproducing a run
 
 ```bash
-git clone https://github.com/YuvrajSingh-mist/smolperfleaderboard.git
-cd smolperfleaderboard
+git clone https://github.com/YuvrajSingh-mist/smolperfbenchmark.git
+cd smolperfbenchmark
 uv sync
 .venv/bin/aiperf --version   # must print 0.11.0
 ```

@@ -21,7 +21,7 @@ mac = [
 
 [project.urls]
 Homepage = "https://smolperfleaderboard.vercel.app/"
-Repository = "https://github.com/YuvrajSingh-mist/smolperfleaderboard"
+Repository = "https://github.com/YuvrajSingh-mist/smolperfbenchmark"
 
 [tool.uv]
 package = false

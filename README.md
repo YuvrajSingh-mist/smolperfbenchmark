@@ -99,8 +99,8 @@ Clone this repo to any directory. Python deps are installed with **uv** into `.v
 
 ```bash
 # uv: https://docs.astral.sh/uv/  (macOS: brew install uv)
-git clone https://github.com/YuvrajSingh-mist/smolperfleaderboard.git
-cd smolperfleaderboard
+git clone https://github.com/YuvrajSingh-mist/smolperfbenchmark.git
+cd smolperfbenchmark
 uv sync                         # aiperf 0.11.0 + hf + chart libs
 uv sync --extra mac             # Mac Mini only: also mlx-lm
 .venv/bin/aiperf --version      # must print 0.11.0
@@ -151,7 +151,7 @@ If you use smolperfleaderboard, the leaderboard, harness, or results, please cre
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.23196838},
-  url       = {https://github.com/YuvrajSingh-mist/smolperfleaderboard}
+  url       = {https://github.com/YuvrajSingh-mist/smolperfbenchmark}
 }
 ```
 

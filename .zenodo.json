@@ -22,7 +22,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/YuvrajSingh-mist/smolperfleaderboard",
+      "identifier": "https://github.com/YuvrajSingh-mist/smolperfbenchmark",
       "relation": "isSupplementTo",
       "scheme": "url"
     },

@@ -2,7 +2,7 @@
 
 **Yuvraj Singh** · 2026  
 **Live leaderboard:** [smolperfleaderboard.vercel.app](https://smolperfleaderboard.vercel.app/)  
-**Harness:** [github.com/YuvrajSingh-mist/smolperfleaderboard](https://github.com/YuvrajSingh-mist/smolperfleaderboard)
+**Harness:** [github.com/YuvrajSingh-mist/smolperfbenchmark](https://github.com/YuvrajSingh-mist/smolperfbenchmark)
 
 ---
 
@@ -140,8 +140,8 @@ If you cite a number from the leaderboard, cite the **full config** and the date
 From the harness repo:
 
 ```bash
-git clone https://github.com/YuvrajSingh-mist/smolperfleaderboard.git
-cd smolperfleaderboard
+git clone https://github.com/YuvrajSingh-mist/smolperfbenchmark.git
+cd smolperfbenchmark
 uv sync
 .venv/bin/aiperf --version   # must print 0.11.0
 ```
@@ -173,7 +173,7 @@ If you use smolperfleaderboard — the leaderboard, harness, or results — plea
       title={smolperfleaderboard: On-Device LLM Leaderboard},
       author={Yuvraj Singh},
       year={2026},
-      howpublished={\url{https://github.com/YuvrajSingh-mist/smolperfleaderboard}},
+      howpublished={\url{https://github.com/YuvrajSingh-mist/smolperfbenchmark}},
 }
 ```
 
@@ -185,7 +185,7 @@ If you use smolperfleaderboard — the leaderboard, harness, or results — plea
 ### Links
 
 - Leaderboard: https://smolperfleaderboard.vercel.app/
-- Harness: https://github.com/YuvrajSingh-mist/smolperfleaderboard
+- Harness: https://github.com/YuvrajSingh-mist/smolperfbenchmark
 - Jetson non-reasoning report: https://www.smolhub.com/posts/jetson-nano-super-benchmark-non-reasoning/
 - Bonsai report: https://www.smolhub.com/posts/jetson-orin-nano-super-bonsai-benchmark/
 
